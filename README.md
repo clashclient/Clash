@@ -3,12 +3,12 @@
   <img width="150" height="150" alt="Clash" src="https://github.com/user-attachments/assets/c2ef8f38-dcfb-4558-90e5-487b3f974be4" />
 
   </a>
-  <h1>Clash 客户端怎么选 (2026年11月更新)</h1>
+  <h1>Clash 客户端怎么选 (2026年12月更新)</h1>
   <p>
     <b>对比矩阵 + 场景选型，再落到各平台 Releases</b>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Update-2026.11-brightgreen.svg" alt="Update">
+    <img src="https://img.shields.io/badge/Update-2026.12-brightgreen.svg" alt="Update">
     <img src="https://img.shields.io/badge/Platform-Win%20%7C%20Mac%20%7C%20iOS%20%7C%20Android%20%7C%20Linux-blue.svg" alt="Platform">
     <img src="https://img.shields.io/badge/Ecosystem-Clash%20%7C%20Mihomo%20%7C%20Sing--box%20%7C%20Xray-orange.svg" alt="Ecosystem">
   </p>
@@ -163,7 +163,7 @@ A. 通常 **1 个维护中客户端** 即可。先定系统，再按「场景选
 **Q. 教程域名为什么是 clashclient.com？**  
 A. 本仓定位是客户端资源分享，图文步骤集中在 clashclient.com 对应页面；安装包仍以各项目 **GitHub Releases**（或本页标明的备份仓）为准。
 
-**Q. 标题写着 2026年11月更新，是不是软件也是这个月发的？**  
+**Q. 标题写着 2026年12月更新，是不是软件也是这个月发的？**  
 A. 不是。那是本 README 的整理月份；客户端版本以各自 Releases 的 Tag / 发布说明为准。
 
 **Q. OpenWRT / 软路由？**  
